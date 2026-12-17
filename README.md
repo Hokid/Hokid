@@ -1,12 +1,16 @@
-<h3 align="center">New project: <a href="https://github.com/Hokid/pins">pins</a></h3>
+<h3 align="center">New project: <a href="https://github.com/Wownote/wownote">Wownote</a></h3>
 
-<p align="center">Don't lose track of what matters while you work with a coding agent.</p>
+<p align="center">A browser for the notes your AI agent writes.</p>
 
 <p align="center">
-  <a href="https://github.com/Hokid/pins"><img src="https://raw.githubusercontent.com/Hokid/pins/main/docs/assets/full-loop.gif" width="100%" alt="An agent pins a question, an approval and a note into the pins TUI beside the chat"></a>
+  <a href="https://wownote.github.io/"><img src="https://raw.githubusercontent.com/Wownote/wownote/main/.github/assets/wownote-window.webp" width="100%" alt="Wownote showing a trip plan that an AI agent made as a web page"></a>
 </p>
 
-<p align="center"><code>go install github.com/hokid/pins/cmd/pins@latest</code></p>
+<p align="center">Free for Windows, macOS and Linux: <a href="https://wownote.github.io/"><b>wownote.github.io</b></a></p>
+
+<br>
+
+<p align="center">Also new: <a href="https://github.com/Hokid/pins"><b>pins</b></a>. Don't lose track of what matters while you work with a coding agent.</p>
 
 <br>
 
