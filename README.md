@@ -3,7 +3,7 @@
 <p align="center">A browser for the notes your AI agent writes.</p>
 
 <p align="center">
-  <a href="https://wownote.github.io/"><img src="https://raw.githubusercontent.com/Wownote/wownote/main/.github/assets/wownote-window.webp" width="100%" alt="Wownote showing a trip plan that an AI agent made as a web page"></a>
+  <a href="https://wownote.github.io/"><img src="https://raw.githubusercontent.com/Wownote/wownote/main/.github/assets/wownote-demo.gif" width="100%" alt="Wownote: asking for a note about the solar system, getting it as a web page that moves, then picking parts of another page for the agent to change"></a>
 </p>
 
 <p align="center">Free for Windows, macOS and Linux: <a href="https://wownote.github.io/"><b>wownote.github.io</b></a></p>
