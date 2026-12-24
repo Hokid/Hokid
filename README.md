@@ -13,7 +13,9 @@
 <pre>
 ~/projects
 ├── <b>ai-agents/</b>
-│   └── <a href="https://github.com/Hokid/pins">pins</a>                       Agent questions and approvals in a terminal pane
+│   ├── <a href="https://github.com/Hokid/pins">pins</a>                       Agent questions and approvals in a terminal pane
+│   └── <b>skills/</b>
+│       └── <a href="https://github.com/Hokid/skills-qc-gate">skills-qc-gate</a>         Test plans and guided QC for AI-written changes
 ├── <b>frontend/</b>
 │   ├── <a href="https://github.com/Hokid/vue-loaders">vue-loaders</a>                loaders.css spinners as Vue components
 │   ├── <a href="https://github.com/Hokid/vuex-up">vuex-up</a>                    Mixins and DI for Vuex modules
@@ -29,8 +31,4 @@
     ├── <a href="https://github.com/Hokid/traceroute-map">traceroute-map</a>             Traceroute hops plotted on a world map
     ├── <a href="https://github.com/org-redtea/async-mirror">async-mirror</a>               Async action state as a plain object
     └── <a href="https://github.com/org-redtea/intervals">intervals</a>                  Merge, clip and select over intervals
-
-~/skills
-└── <b>ai-agents/</b>
-    └── <a href="https://github.com/Hokid/skills-qc-gate">skills-qc-gate</a>             Test plans and guided QC for AI-written changes
 </pre>
