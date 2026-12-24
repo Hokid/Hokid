@@ -15,7 +15,7 @@
 ├── <b>ai-agents/</b>
 │   ├── <a href="https://github.com/Hokid/pins">pins</a>                       Agent questions and approvals in a terminal pane
 │   └── <b>skills/</b>
-│       └── <a href="https://github.com/Hokid/skills-qc-gate">skills-qc-gate</a>         Test plans and guided QC for AI-written changes
+│       └── <a href="https://github.com/Hokid/skills-qc-gate">qc-gate</a>                Test plans and guided QC for AI-written changes
 ├── <b>frontend/</b>
 │   ├── <a href="https://github.com/Hokid/vue-loaders">vue-loaders</a>                loaders.css spinners as Vue components
 │   ├── <a href="https://github.com/Hokid/vuex-up">vuex-up</a>                    Mixins and DI for Vuex modules
